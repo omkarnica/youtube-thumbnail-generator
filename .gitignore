@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.env
+
+# Generated outputs (un-gitignore one sample run for submission below)
+outputs/*
+!outputs/20260524_232557*/
+!outputs/20260524_232557*/**
